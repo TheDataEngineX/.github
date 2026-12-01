@@ -1,124 +1,53 @@
 # TheDataEngineX
 
-Unified Data + ML + AI framework — config-driven, self-hosted, production-ready
+We help small businesses know what is true, see what is
+coming, and act on it - AI working on their own data,
+turning it into growth.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/TheDataEngineX/dataenginex/blob/main/LICENSE)
-[![Python 3.13+](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
-[![PyPI](https://img.shields.io/pypi/v/dataenginex?label=dataenginex)](https://pypi.org/project/dataenginex/)
-[![Discussions](https://img.shields.io/github/discussions/TheDataEngineX/.github?label=discussions)](https://github.com/orgs/TheDataEngineX/discussions)
+**How we are different:** Other tools give you pieces - a
+dashboard here, a forecast there, a generic chatbot
+somewhere else - and ask you to trust them. TheDataEngineX
+is one platform where Clarity, Foresight, and Action work
+together, and its AI works only from your own data and
+documents: every number, forecast, and answer carries its
+proof - where it came from, how it was checked, what it
+cost.
 
----
+**What it means to you:** You stop running your business on
+gut feel and stale spreadsheets. You see your business as
+it really is, you see problems and opportunities before
+they arrive, and you get help acting while there is still
+time - including asking your business a question in plain
+words and getting an answer you can check.
 
-One `dex.yaml` defines your entire pipeline — from data ingestion through ML training to AI agents.
-Opinionated defaults that work out of the box, swap any layer via extras.
+**Benefits you get:** Sell more of what sells. Stop
+stocking what does not. Catch problems early instead of at
+month-end. Get back the hours lost to manual reports - ask
+in plain words, get a cited answer in seconds. Make
+decisions you can defend - to yourself, your team, your
+bank - because every one comes with evidence. All without
+hiring a data team or buying enterprise software.
 
-> **Self-hosted.** Your data never leaves your infrastructure.
-> **Config-driven.** One YAML file defines everything.
-> **Local-first.** DuckDB embedded, Ollama for LLMs — no external services required.
+## The three pillars
 
----
+- **CLARITY** - what is true? (the Data System)
+- **FORESIGHT** - what will happen? (the ML System)
+- **ACTION** - what to do, and help doing it (the AI System)
 
-## The Platform
-
-```mermaid
-graph LR
-    subgraph Config ["dex.yaml"]
-        direction TB
-        DC[data:\nsources, pipelines, quality]
-        MC[ml:\ntracking, training, serving]
-        AC[ai:\nLLM, retrieval, agents]
-    end
-
-    subgraph Core ["dataenginex (pip install)"]
-        direction TB
-        REG[Plugin Registry\nConnectors · Transforms · Backends]
-        API[FastAPI\nJWT · RBAC · SCIM · rate limit · metrics]
-        OB[Observability\nstructlog · Prometheus · OTEL · Langfuse]
-    end
-
-    subgraph Extras ["pip install dataenginex[extra]"]
-        CL[cloud: S3 · GCS · BigQuery]
-        AU[auth: RS256/JWKS · SCIM v2 · LDAP]
-        OV[observability: Langfuse LLM tracing]
-    end
-
-    Config --> Core
-    Extras -->|same interface| Core
-
-    subgraph Products
-        ST[DEX Studio\nWeb UI]
-        INF[InfraDEX\nK3s · Helm · Terraform]
-    end
-
-    ST -->|HTTP :7860| Core
-    INF -->|deploys| Core
-```
-
----
+Three pillars, one discipline: everything defined as code,
+checked by contracts or eval gates, and proven by a receipt
+for every run - data, model, or AI.
 
 ## Repositories
 
-| Repo | What it does | Status |
-| --- | --- | --- |
-| [**dataenginex**](https://github.com/TheDataEngineX/dataenginex) | Core framework: config, CLI, pipelines, ML registry, LLM routing, AI agents, PrivacyGuard | [![PyPI](https://img.shields.io/pypi/v/dataenginex)](https://pypi.org/project/dataenginex/) |
-| [**dex-studio**](https://github.com/TheDataEngineX/dex-studio) | Web UI: pipelines, ML experiments, AI playground, SQL console (FastAPI + Jinja2 + HTMX) | Alpha |
-| [**infradex**](https://github.com/TheDataEngineX/infradex) | IaC: K3s, Helm charts, Terraform — Authentik, Prometheus, Grafana, ArgoCD | Alpha |
+- **dataenginex** - the foundation: the shared kernel and
+  the Clarity (Data) system. Design docs live in its docs/
+  folder.
+- **dex-studio** - the dex runtime: one container image,
+  identical on a laptop and in the cloud.
+- **website** - TheDataEngineX.org (rewrite follows the
+  first release).
 
----
-
-## Quick Start
-
-```bash
-pip install dataenginex
-dex validate dex.yaml
-dex serve --config dex.yaml   # → http://localhost:17000
-```
-
-```bash
-# From source
-git clone https://github.com/TheDataEngineX/dataenginex && cd dataenginex
-uv sync && uv run poe dev     # → http://localhost:17000
-```
-
-**Optional extras:**
-
-```bash
-pip install "dataenginex[cloud]"        # S3 · GCS · BigQuery connectors
-pip install "dataenginex[ml]"           # scikit-learn · sentence-transformers
-pip install "dataenginex[delta]"        # Delta Lake connector
-pip install "dataenginex[postgres]"     # asyncpg for Postgres lineage
-pip install "dataenginex[qdrant]"       # Qdrant vector store
-pip install "dataenginex[queue]"        # arq background jobs
-pip install "dataenginex[pytorch]"      # PyTorch ML
-pip install "dataenginex[tracking]"     # MLflow experiment tracking
-pip install 'litellm>=1.83.3' --no-deps # 100+ LLM providers (separate install)
-```
-
----
-
-## Why DataEngineX
-
-| | DataEngineX | DIY stack |
-| --- | --- | --- |
-| **Config** | One `dex.yaml` for data + ML + AI | Separate configs per tool |
-| **Install** | `pip install dataenginex` | 10+ packages to wire together |
-| **Backends** | Swap via extras, same interface | Rewrite integration code |
-| **Self-hosted** | Works on laptop, VPS, or K8s | Cloud lock-in or complex setup |
-| **Observability** | structlog + Prometheus + OTEL | Manual instrumentation |
-| **Local-first** | DuckDB + Ollama defaults | External services required |
-
----
-
-## Community
-
-| | |
-| --- | --- |
-| **Documentation** | [docs.thedataenginex.org](https://docs.thedataenginex.org) |
-| **Discussions** | [github.com/orgs/TheDataEngineX/discussions](https://github.com/orgs/TheDataEngineX/discussions) |
-| **Bug reports** | Open an issue in the relevant repo |
-| **Contributing** | [CONTRIBUTING.md](https://github.com/TheDataEngineX/.github/blob/main/CONTRIBUTING.md) |
-| **Security** | [SECURITY.md](https://github.com/TheDataEngineX/.github/blob/main/SECURITY.md) |
-
----
-
-**MIT License** · **Python 3.13+** · **Self-hosted** · **Production-grade**
+Status: under construction. The foundation's definition
+models exist and are tested; the platform is being built
+milestone by milestone, in the open.
