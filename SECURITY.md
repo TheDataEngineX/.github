@@ -45,7 +45,7 @@ TheDataEngineX follows these security practices across all repos:
 - **No hardcoded secrets** — all credentials via environment variables
 - **Parameterized queries** — never SQL concatenation
 - **Input validation** — Pydantic models at API boundaries
-- **Dependency auditing** — automated via `uv run poe security`
+- **Dependency auditing** — Dependabot alerts and CodeQL scanning on every repository
 - **Container security** — non-root users, minimal base images, no unnecessary packages
 - **HTTPS only** — all production traffic encrypted
 - **Least privilege** — minimal permissions for service accounts

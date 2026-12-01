@@ -1,37 +1,44 @@
 # Support
 
-Need help with DataEngineX? Here's where to find it.
+Need help with TheDataEngineX? Here is where to find it.
 
 ## Documentation
 
-- [DEX Docs](https://docs.thedataenginex.org) — Core framework
-- [DEX Studio Docs](https://github.com/TheDataEngineX/dex-studio) — Web UI
-- [InfraDEX Docs](https://github.com/TheDataEngineX/infradex) — Infrastructure
+- Platform design: the `docs/` folder of the
+  [dataenginex](https://github.com/TheDataEngineX/dataenginex)
+  repository - vision, architecture, the data layer system, and
+  the system and product designs.
+- Runtime: the [dex-studio](https://github.com/TheDataEngineX/dex-studio)
+  repository readme.
+- AI assistant: the [dex](https://github.com/TheDataEngineX/dex)
+  repository readme.
 
-## Getting Help
+## Getting help
 
-### GitHub Discussions
+### Questions and ideas
 
-For questions, ideas, and community support:
-[github.com/orgs/TheDataEngineX/discussions](https://github.com/orgs/TheDataEngineX/discussions)
+Use [GitHub Discussions](https://github.com/orgs/TheDataEngineX/discussions)
+or the issues of the repository your question belongs to.
 
-### Issue Tracker
+### Bugs and feature requests
 
-For bugs and feature requests, use the issue tracker in the relevant repo:
+Open an issue in the relevant repository:
 
-| Repo | Issues |
-|------|--------|
-| DEX | [Issues](https://github.com/TheDataEngineX/dataenginex/issues) |
-| dex-studio | [Issues](https://github.com/TheDataEngineX/dex-studio/issues) |
-| infradex | [Issues](https://github.com/TheDataEngineX/infradex/issues) |
+| Repository | What it is | Issues |
+|------|--------|--------|
+| dataenginex | Foundation package (Layer 0) | [Issues](https://github.com/TheDataEngineX/dataenginex/issues) |
+| dex-studio | Runtime (Layer 1) | [Issues](https://github.com/TheDataEngineX/dex-studio/issues) |
+| dex | AI assistant product | [Issues](https://github.com/TheDataEngineX/dex/issues) |
+| website | TheDataEngineX.org | [Issues](https://github.com/TheDataEngineX/website/issues) |
 
-## What NOT to Use Issues For
+## What not to use issues for
 
-- General questions → use Discussions
-- Security vulnerabilities → see [SECURITY.md](SECURITY.md)
-- Feature requests without context → use the Feature Request template
+- Security vulnerabilities - see [SECURITY.md](SECURITY.md);
+  never report them in public.
+- Questions with no repository home - start in Discussions.
 
-## Response Times
+## Response times
 
-This is an open-source project maintained by volunteers. We aim to respond to
-issues within a week, but response times may vary.
+TheDataEngineX is built by a small team. We aim to give every
+issue a first response within two business days; resolution
+times vary with severity and the milestone in flight.

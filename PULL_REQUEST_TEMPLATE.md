@@ -16,9 +16,7 @@
 
 ## Checklist
 
-- [ ] Tests added/updated
+- [ ] Tests added/updated and passing
 - [ ] Documentation updated (if applicable)
-- [ ] `uv run poe lint` passes
-- [ ] `uv run poe typecheck` passes
-- [ ] `uv run poe check-all` passes
+- [ ] Commits signed off (DCO: `git commit -s`)
 - [ ] No breaking changes (or documented in description)

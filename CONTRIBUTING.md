@@ -1,71 +1,54 @@
 # Contributing to TheDataEngineX
 
-Thank you for your interest in contributing to TheDataEngineX! This guide covers
-the org-wide contribution process. Individual repos may have additional guidelines.
+Thank you for your interest in contributing. This guide covers the
+organization-wide process; each repository's own CONTRIBUTING.md
+carries its repo-specific workflow and governs where the two differ.
 
-## How to Contribute
+## The process in brief
 
-### Reporting Bugs
+1. Work starts as an issue in the repository it belongs to.
+   Delivery work is tracked on the organization's board,
+   [TheDataEngineX - Delivery](https://github.com/orgs/TheDataEngineX/projects/3).
+2. Work happens on a short-lived feature branch -
+   `feature/<short-name>` - never directly on `main`.
+3. Open a pull request into `main`. Say what changed, why, and how
+   it was tested. Reference the issue it closes.
+4. The project lead reviews; one approval is required. After merge,
+   delete the feature branch.
 
-1. Check [existing issues](https://github.com/TheDataEngineX/dataenginex/issues) first
-2. Use the **Bug Report** issue template
-3. Include reproduction steps, expected vs. actual behavior, and environment details
+## Ground rules
 
-### Suggesting Features
+- **License**: Apache-2.0 across the organization (decision 0003
+  in the dataenginex repository). Contributions are accepted under
+  the Developer Certificate of Origin - sign off every commit with
+  `git commit -s`. There is no CLA.
+- **Decisions are recorded**: architecture, scope, and licensing
+  decisions go into the decision log
+  (`dataenginex/docs/decisions/`) as the next numbered record, in
+  the same pull request as the change they explain.
+- **One milestone at a time**: park new ideas in an issue or the
+  decision log instead of expanding a branch.
+- **Plain ASCII** in code and documentation.
+- **Tests are the spec**: a change ships with the tests that prove
+  it; for data work that means the golden, contract, property, and
+  idempotency suites where they apply.
 
-1. Open a **Feature Request** issue
-2. Describe the problem it solves and the proposed solution
-3. Tag with the relevant component (api, data, ml, config, cli)
+## Reporting bugs and suggesting features
 
-### Submitting Pull Requests
+- Check the repository's existing issues first.
+- Bugs: include reproduction steps, expected vs. actual behavior,
+  and your environment.
+- Features: describe the problem being solved before the proposed
+  solution, and name the pillar it serves - Clarity (data),
+  Foresight (ML), or Action (AI).
 
-1. Fork the repo and create a feature branch with a descriptive name
-2. Follow [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`
-3. Ensure all checks pass before requesting review
-4. Reference related issues: `feat: add drift detection (#42)`
+## Security
 
-## Development Setup
-
-All repos use the same toolchain:
-
-```bash
-# Prerequisites
-python >= 3.13
-uv  # Package manager (https://docs.astral.sh/uv/)
-
-# Clone and setup
-git clone https://github.com/TheDataEngineX/<repo>
-cd <repo>
-uv sync
-
-# Quality checks
-uv run poe lint           # Ruff lint
-uv run poe typecheck      # mypy --strict
-uv run poe check-all     # lint + typecheck + tests
-```
-
-## Coding Standards
-
-- **Type hints** on all public functions (params + return)
-- **`from __future__ import annotations`** in all source files
-- **Ruff** for linting (E, F, I, B, UP, SIM, C90)
-- **mypy --strict** for type checking
-- **pytest** for testing (80%+ coverage target)
-- **Structured logging** — never `print()` or f-strings in log calls
-
-## Code Review Process
-
-1. All PRs require at least one approval
-2. CI must pass (lint, typecheck, test)
-3. Breaking changes require discussion in the PR
-4. Maintainers may request changes or suggest alternatives
+Never open a public issue for a vulnerability. Follow
+[SECURITY.md](SECURITY.md) instead.
 
 ## Community
 
-- [GitHub Discussions](https://github.com/orgs/TheDataEngineX/discussions) — questions, ideas, show & tell
-- [Issue Tracker](https://github.com/TheDataEngineX/dataenginex/issues) — bugs, features, tasks
-
-## License
-
-By contributing, you agree that your contributions will be licensed under the
-same license as the project (MIT).
+Questions and ideas belong in the repository's issues or in
+[GitHub Discussions](https://github.com/orgs/TheDataEngineX/discussions).
+Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).

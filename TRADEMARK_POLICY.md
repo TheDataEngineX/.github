@@ -4,7 +4,7 @@ This policy explains how people may use the DataEngineX name and branding.
 
 ## Purpose
 
-DataEngineX (formerly DEX) is open source and free to use under the project license. At the same time, the project name and identity should not be misrepresented.
+DataEngineX is open source and free to use under the project license. At the same time, the project name and identity should not be misrepresented.
 
 ## Code vs Brand
 
