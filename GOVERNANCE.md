@@ -1,37 +1,49 @@
 # Governance and Legal
 
-This document defines the governance model and legal posture for DataEngineX.
+This document defines the governance model and legal posture for
+TheDataEngineX.
 
 ## Legal Structure
 
-DataEngineX is currently maintained as an open-source project under maintainer stewardship.
-
-- Current model: maintainer-led open-source project
-- Future option: migrate to a formal legal entity (foundation/non-profit/company-backed OSS) if scale or compliance requires it
+TheDataEngineX is an organization with an established company and
+team. The open-source work in this GitHub organization is led by
+the project lead (Jayapal Reddy Myaka) and carried out with the
+organization's team members and outside contributors.
 
 ## Open-Source License
 
-DataEngineX is licensed under the OSI-approved MIT License.
+TheDataEngineX foundation is licensed under the Apache License,
+Version 2.0 (decision 0003 in the dataenginex repository).
 
-- License file: `LICENSE`
-- SPDX identifier: `MIT`
+- License file: `LICENSE` in each repository
+- SPDX identifier: `Apache-2.0`
+- Contributions are accepted under the Developer Certificate of
+  Origin (DCO) - sign-off, no CLA.
 
 ## Governance Model
 
 ### Roles
 
-- **Owner/Maintainer**: final decisions on roadmap, releases, and governance
-- **Contributors**: submit issues, discussions, pull requests, and documentation updates
-- **Reviewers**: maintainers or trusted contributors with review permissions
+- **Project lead**: final decisions on roadmap, releases, and
+  governance.
+- **Team members**: organization members with repository access
+  by area (data, ML, AI, security and networking practices).
+- **Contributors**: anyone submitting issues, discussions, pull
+  requests, and documentation updates.
+- **Reviewers**: team members or trusted contributors with review
+  responsibility in their area.
 
 ### Decision Process
 
-1. Open an Issue or Discussion
-1. Propose scope and trade-offs
-1. Collect feedback from maintainers/community
-1. Merge via pull request with documented rationale
+1. Open an Issue or Discussion.
+2. Propose scope and trade-offs.
+3. Collect feedback from the lead, team, and community.
+4. Merge via pull request with documented rationale.
 
-For major changes (architecture, security, release process), prefer ADR updates under `docs/adr/`.
+Architecture decisions are recorded as decision records in the
+dataenginex repository (`docs/decisions/`); the decision log
+there is the index. Work is tracked on the organization's
+GitHub Projects board.
 
 ## Community Standards
 
@@ -42,16 +54,12 @@ For major changes (architecture, security, release process), prefer ADR updates 
 
 ## Project Identity and Trademark
 
-Code is open under MIT, but branding and project identity are protected by policy.
+Code is open under Apache-2.0, but branding and project identity
+are protected by policy.
 
 - Trademark policy: `TRADEMARK_POLICY.md`
 
 ## Governance Evolution
 
-If DataEngineX grows substantially, maintainers may adopt:
-
-- A steering group or maintainer council
-- A published release governance cadence
-- A formal legal entity for funding, contracting, and trademark administration
-
-Changes to governance should be proposed by PR against this file.
+Changes to governance are proposed by pull request against this
+file and approved by the project lead.
