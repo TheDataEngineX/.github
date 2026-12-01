@@ -40,14 +40,25 @@ for every run - data, model, or AI.
 
 ## Repositories
 
-- **dataenginex** - the foundation: the shared kernel and
-  the Clarity (Data) system. Design docs live in its docs/
-  folder.
-- **dex-studio** - the dex runtime: one container image,
-  identical on a laptop and in the cloud.
-- **website** - TheDataEngineX.org (rewrite follows the
-  first release).
+- **dataenginex** - the foundation package (Layer 0): the
+  shared kernel and the Clarity (Data) system. The design
+  documents live in its docs/ folder.
+- **dex-studio** - the runtime (Layer 1): loads a project
+  and runs it; one image, identical on a laptop and in the
+  cloud. Its command line is `dataenginex`.
+- **dex** - the AI assistant product (Layer 2 services):
+  the Action pillar's assistant stack.
+- **website** - TheDataEngineX.org (the full rewrite
+  follows the first release).
+- **handbook** - internal governance (private): the
+  charter, the OKRs, and the audit record.
 
-Status: under construction. The foundation's definition
-models exist and are tested; the platform is being built
-milestone by milestone, in the open.
+## Status
+
+Under construction, in the open. The foundation kernel
+(M0) is complete and tested; Phase 0 (December 2026) is
+underway - the retail starter proof, the Foresight and
+Action design packs, and the dex local runtime. Delivery
+is tracked on the
+[TheDataEngineX - Delivery](https://github.com/orgs/TheDataEngineX/projects/3)
+board. Apache-2.0 throughout.
